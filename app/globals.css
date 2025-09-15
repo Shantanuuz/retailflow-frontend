@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: system-ui, sans-serif;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+    }
+
+    .btn-secondary {
+        @apply bg-secondary-100 hover:bg-secondary-200 text-secondary-800 font-medium py-2 px-4 rounded-lg transition-all duration-200 border border-secondary-200 hover:border-secondary-300;
+    }
+
+    .card {
+        @apply bg-white rounded-xl shadow-sm border border-secondary-200 p-6 hover:shadow-md transition-all duration-200;
+    }
+
+    .input-field {
+        @apply w-full px-3 py-2 border border-secondary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors;
+    }
+
+    .label {
+        @apply block text-sm font-medium text-secondary-700 mb-1;
+    }
+
+    .gradient-bg {
+        @apply bg-gradient-to-br from-primary-50 via-white to-primary-100;
+    }
+
+    .modern-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .purple-gradient {
+        background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 25%, #a8edea 50%, #fed6e3 75%, #d299c2 100%);
+    }
+
+    .tech-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    }
+
+    .sunset-gradient {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+
+    .ocean-gradient {
+        background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    }
+
+    .cosmic-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+    }
+
+    .glass-card {
+        @apply bg-white/80 backdrop-blur-sm rounded-xl shadow-lg border border-white/20 p-6;
+    }
+
+    .glass-form {
+        @apply bg-white/90 backdrop-blur-md rounded-2xl shadow-2xl border border-white/30 p-8;
+    }
+
+    .metric-card {
+        @apply card hover:scale-105 transition-transform duration-200 cursor-pointer;
+    }
+
+    .floating-animation {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+}
