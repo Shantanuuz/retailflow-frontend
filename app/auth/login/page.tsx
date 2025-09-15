@@ -110,11 +110,7 @@ export default function LoginPage() {
                             </div>
                         </div>
 
-                        <div className="mt-4 p-4 bg-gray-50 rounded-lg">
-                            <p className="text-sm text-gray-600 mb-2">For testing purposes:</p>
-                            <p className="text-xs text-gray-500">Email: demo@xenosync.com</p>
-                            <p className="text-xs text-gray-500">Password: demo123</p>
-                        </div>
+            
                     </div>
                 </div>
             </div>
